@@ -1,0 +1,25 @@
+# Personal memory / private context
+MEMORY.md
+memory/
+
+# Local state / local tooling
+.state/
+.openclaw/
+.clawhub/
+
+# Local notes that may contain personal identifiers
+TOOLS.md
+USER.md
+IDENTITY.md
+SOUL.md
+AGENTS.md
+HEARTBEAT.md
+BOOTSTRAP.md
+
+# Local automation outputs / histories
+price_history/
+steam_price_history/
+
+# Local one-off scripts containing personal routing IDs
+steam_price_monitor.py
+forza_horizon_monitor.py
