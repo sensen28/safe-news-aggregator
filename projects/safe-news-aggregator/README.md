@@ -1,5 +1,7 @@
 # safe-news-aggregator
 
+**English** | [简体中文](./README.zh-CN.md)
+
 A small, read-only news aggregation project used by the `safe-news-aggregator` OpenClaw skill.
 
 It collects items from multiple external sources, normalizes them into one schema, marks them as untrusted, deduplicates overlapping stories, and returns compact briefing-ready output.
@@ -17,6 +19,7 @@ It collects items from multiple external sources, normalizes them into one schem
 ```text
 projects/safe-news-aggregator/
 ├── README.md
+├── README.zh-CN.md
 ├── references/
 │   ├── source-config.md
 │   └── source-safety.md
