@@ -20,6 +20,10 @@ BOOTSTRAP.md
 price_history/
 steam_price_history/
 
+# Python caches
+__pycache__/
+*.pyc
+
 # Local one-off scripts containing personal routing IDs
 steam_price_monitor.py
 forza_horizon_monitor.py
