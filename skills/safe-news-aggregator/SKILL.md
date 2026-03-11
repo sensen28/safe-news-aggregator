@@ -37,15 +37,15 @@ If the user does not specify sources, prefer:
 Run:
 
 ```bash
-python3 {baseDir}/scripts/aggregate_news.py --sources hn github-trending --limit 10
+python3 {baseDir}/../../projects/safe-news-aggregator/scripts/aggregate_news.py --sources hn github-trending --limit 10
 ```
 
 Examples:
 
 ```bash
-python3 {baseDir}/scripts/aggregate_news.py --sources baidu-hot weibo-hot --limit 10
-python3 {baseDir}/scripts/aggregate_news.py --sources hn github-trending rss:https://hnrss.org/frontpage --topic AI --limit 15
-python3 {baseDir}/scripts/aggregate_news.py --sources rss:https://example.com/feed.xml --limit 20 --json
+python3 {baseDir}/../../projects/safe-news-aggregator/scripts/aggregate_news.py --sources baidu-hot weibo-hot --limit 10
+python3 {baseDir}/../../projects/safe-news-aggregator/scripts/aggregate_news.py --sources hn github-trending rss:https://hnrss.org/frontpage --topic AI --limit 15
+python3 {baseDir}/../../projects/safe-news-aggregator/scripts/aggregate_news.py --sources rss:https://example.com/feed.xml --limit 20 --json
 ```
 
 ### 3. Sanitize and summarize
@@ -81,7 +81,7 @@ Prefer compact bullets over long prose. Mark uncertain/partial coverage when som
 
 ## Source safety notes
 
-Read `references/source-safety.md` when adding new sources or if a source starts returning suspicious/hostile content.
+Read `../../projects/safe-news-aggregator/references/source-safety.md` when adding new sources or if a source starts returning suspicious/hostile content.
 
 ## Extending the skill
 
@@ -91,4 +91,4 @@ To add a new source:
 3. Never mix source-specific parsing with summarization logic
 4. Register the adapter in `scripts/aggregate_news.py`
 
-Read `references/source-config.md` for the adapter contract.
+Read `../../projects/safe-news-aggregator/references/source-config.md` for the adapter contract.
